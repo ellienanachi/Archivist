@@ -1,0 +1,33 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Node / web
+node_modules/
+dist/
+build/
+.next/
+.vercel/
+npm-debug.log*
+yarn-error.log*
+
+# Android
+*.apk
+*.aab
+.gradle/
+local.properties
+android/app/release/
+
+# iOS / Xcode
+ios/Pods/
+*.xcuserstate
+xcuserdata/
+DerivedData/
+
+# Editors and OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
