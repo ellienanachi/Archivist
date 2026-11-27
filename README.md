@@ -17,12 +17,6 @@ Archivist is a cross-platform notes and file organizer for students. It keeps le
 
 The full backlog (Epic → Feature → Story → Task) is tracked in this repository's **GitHub Project**.
 
-## Planned Stack
-
-- **Backend:** Supabase (database, authentication, file storage)
-- **Web hosting:** Vercel
-- **Platforms:** Web, Android, iOS
-
 ## Team
 
 IT317 – Project Management for Information Technology, G7, Group 6
